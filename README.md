@@ -55,8 +55,8 @@
 
 이 목록을 함께 만들어 주신 모든 분들께 감사드립니다.
 
-<a href="https://github.com/[아이디]/awesome-korean-dev-resources/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=[아이디]/awesome-korean-dev-resources" />
+<a href="https://github.com/yeon-create/awesome-korean-dev-resources/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=yeon-create/awesome-korean-dev-resources" />
 </a>
 
 ## 📄 라이선스
